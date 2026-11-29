@@ -308,6 +308,10 @@ html, body {
   background: var(--green); box-shadow: 0 0 12px var(--green); border-color: var(--green);
 }
 .cc:active { transform: scale(0.92); }
+.cc:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 2px;
+}
 
 /* ── MEMORY GAME ─────────────────────────────────────── */
 .mem-timer-bar {
@@ -332,6 +336,10 @@ html, body {
 .mc.sel   { background: var(--cyan); box-shadow: 0 0 10px var(--cyan); border-color: var(--cyan); }
 .mc.wrong { background: var(--red); border-color: var(--red); }
 .mc.locked { cursor: default; }
+.mc:focus-visible {
+  outline: 2px solid var(--yellow);
+  outline-offset: 2px;
+}
 
 /* ── ROUND RESULT ────────────────────────────────────── */
 .round-result-title {
@@ -499,6 +507,10 @@ html, body {
 .oc:hover { border-color: var(--green); color: var(--green); }
 .oc.oc-done { background: var(--green-dim); border-color: var(--green); color: var(--green); opacity: 0.5; }
 .oc.oc-wrong { border-color: var(--red); color: var(--red); }
+.oc:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 2px;
+}
 
 /* ── SCRAMBLE GAME ───────────────────────────────────────── */
 .scramble-word {
@@ -522,6 +534,10 @@ html, body {
 }
 .process-pill:hover { transform: scale(1.06); }
 .process-pill:active { transform: scale(0.94); }
+.process-pill:focus-visible {
+  outline: 2px solid var(--yellow);
+  outline-offset: 2px;
+}
 @keyframes pill-pop { from { transform: scale(0.5); opacity: 0; } to { transform: scale(1); opacity: 1; } }
 
 /* ── BINARY GAME ─────────────────────────────────────────── */
@@ -532,6 +548,10 @@ html, body {
 }
 .binary-choices { display: flex; gap: 0.75rem; flex-wrap: wrap; justify-content: center; }
 .binary-btn { min-width: 80px; padding: 0.6rem 1.2rem; font-size: 1.1rem; }
+.binary-btn:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 2px;
+}
 
 /* ── STROOP GAME ─────────────────────────────────────────── */
 .stroop-word {
@@ -549,6 +569,10 @@ html, body {
 .stroop-btn:hover { transform: scale(1.1); box-shadow: 0 0 16px rgba(255,255,255,.3); }
 .stroop-btn:active { transform: scale(0.94); }
 .stroop-btn:disabled { opacity: 0.4; cursor: default; transform: none; }
+.stroop-btn:focus-visible {
+  outline: 2px solid #000;
+  outline-offset: 2px;
+}
 
 /* ── HOLD GAME ───────────────────────────────────────────── */
 .hold-target-label { color: var(--muted); font-size: 0.75rem; letter-spacing: 0.2em; }
@@ -612,6 +636,10 @@ html, body {
 }
 .simon-key:hover:not(:disabled) { border-color: var(--cyan); color: var(--cyan); }
 .simon-key:disabled { opacity: 0.3; cursor: default; }
+.simon-key:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 2px;
+}
 .simon-key-flash { background: var(--cyan) !important; border-color: var(--cyan) !important; color: var(--bg) !important; }
 .simon-progress { color: var(--cyan); font-size: 0.9rem; letter-spacing: 0.1em; }
 
